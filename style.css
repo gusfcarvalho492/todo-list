@@ -1,0 +1,113 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+ID:wght@100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body {
+    /*background-color: rgb(35, 7, 46);*/
+    background-color: rgb(38, 8, 48);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    --themeColor: rgb(255, 0, 179);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+    font-size: 4rem;
+    padding-bottom: 1rem;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.task input {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    overflow-wrap: break-word;
+    appearance: none;
+    border-radius: 4px;
+    border: 2px solid white;
+}
+
+.task p {
+    flex-grow: 1;
+    padding-bottom: .5rem;
+    border-bottom: 2px solid white;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+}
+
+.task input:checked {
+    background-color: var(--themeColor);
+}
+
+
+.task input:checked + p{
+    opacity: 0.3;
+    text-decoration: line-through;
+}
+
+.task i {
+    font-size: 2rem;
+    color: var(--themeColor);
+}
+
+.userInputContainer {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    margin-bottom: 4rem;
+}
+
+.userInputContainer input {
+    flex-grow: 1;
+    max-width: 80%;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding: 1.5rem;
+    height: 35px;
+    background: rgba(0, 0, 0, 0.192);
+    border: solid 2px rgb(255, 255, 255);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.userInputContainer input::placeholder {
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.userInputContainer i {
+    font-size: 2rem;
+    color: var(--themeColor);
+    
+}
